@@ -6,8 +6,7 @@ This documentation will enable you to be a Sedela contributor of new reflexive s
 * Discover underlying technologies
    * Angular
    * Cozy 
-* [Install your own development environment](https://github.com/sedela/sedela.github.io/wiki/Development-Environment)
-[test](Development-Environment)
+* [Install your own development environment](Development-Environment)
 * Develop Your first Service
 
 
