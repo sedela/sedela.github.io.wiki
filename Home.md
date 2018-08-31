@@ -1,4 +1,4 @@
-This is the first trial.
+This is the first trial, "under construction" documentation. 
 
 This documentation will enable you to be a Sedela contributor of new reflexive services. 
 
@@ -6,7 +6,8 @@ This documentation will enable you to be a Sedela contributor of new reflexive s
 * Discover underlying technologies
    * Angular
    * Cozy 
-* Install your own development environment
+* [Install your own development environment](https://github.com/sedela/sedela.github.io/wiki/Development-Environment)
+[test](Development-Environment)
 * Develop Your first Service
 
 
