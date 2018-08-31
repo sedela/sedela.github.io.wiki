@@ -6,8 +6,8 @@ The recommended environment is Ubuntu (or Debian) on a Virtualbox Virtual Machin
    * Hyper-V is a virtualisation mode specific to Windows conflictng with Virtualbox virtualisation mode
    * This also means that Virtualbox and Docker are incompatible on Windows
 * Install Virtualbox and Ubuntu (or Debian) following one of those tutos: 
-   * (https://itsfoss.com/install-linux-in-virtualbox/)[Install linux in virtualbox]
-   * (https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/installez-linux-dans-une-machine-virtuelle)[Installez Linux dans une machine virtuelle]
+   * [Install linux in virtualbox](https://itsfoss.com/install-linux-in-virtualbox/)
+   * [Installez Linux dans une machine virtuelle](https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/installez-linux-dans-une-machine-virtuelle)
 * Don't forget:
    * To install Virtualbox Guest Additions to run the Ubuntu virtual machine in full-screen mode
    * To define a shared folder between Windows and Ubuntu Virtual Machine to get access to your own files even if your VM is down.
