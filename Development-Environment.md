@@ -33,9 +33,13 @@ Penser à lancer cette commande réguliérement pour avoir les derniéres mise �
 
 # Mettre en place un environnement de développement Angular
 
-Un environnement de développement Angular : [Visual Studio Code] (https://code.visualstudio.com/) par exemple 
+Some convenient IDE exist:
+* un bon éditeur atom [installation Ubuntu](https://doc.ubuntu-fr.org/atom#installation)
+* Un environnement de développement Angular : [Visual Studio Code] (https://code.visualstudio.com/) par exemple 
+
+
 * il faut installer [npm](https://www.npmjs.com/get-npm) pour gérer la configuration de javascript (choisir la verssion LTS)
-* installation de Angular : npm -g install @angular/cli
+* installation de Angular : ``npm -g install @angular/cli``
 
 On synchronise les répertoires de la machine de dev et la machine de test : 
 ou on passe par github 
