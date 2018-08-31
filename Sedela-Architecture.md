@@ -23,7 +23,15 @@ Technically, these views/services are designed as Angular components, so they ma
 ## Peers and Tutors discussions 
 Reflection is easier when discussion with another trusted person is possible. Sedela enables the learner to contact some other persons, like peers or tutors, share some view, and initiate a discussion. 
 
-Technically, these discussions are initiated thanks Czoy's [sharing services](https://docs.cozy.io/en/cozy-stack/sharing/)
+Technically, these discussions are initiated thanks Cozy's [sharing services](https://docs.cozy.io/en/cozy-stack/sharing/)
+
+## Community services
+A community service is a way to share insights on learning of people sharing some common values, or objectives. It may be a classroom, schools alumni, etc.
+A learner joining such a community will share some view with this community. Hence, he will be able to get some community indicators, without directly disclosing information to third parties. 
+
+Communities helps to manage data use agreements. 
+
+Services will be implemented with semantic federated queries. Communities will be based on something...
 
 
 
