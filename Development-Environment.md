@@ -14,6 +14,7 @@ The recommended environment is Ubuntu (or Debian) on a Virtualbox Virtual Machin
         * déclarer a partage folder
         * mount -t vboxsf partage hote
         * ou dans /etc/fstab : partage /home/jgilliot/hote vboxsf defaults 0 0
+   * After installation is done, don't forget to update your installation ``sudo apt-get update``
 
 
 
@@ -49,5 +50,10 @@ on le lance par la commande décrite ici https://docs.cozy.io/en/dev/app/ avec r
 [Bonne pratiques Angular](https://angular.io/guide/styleguide)
 
 # Few tricks
+Here are some tricks about Linux or Javascript environment
+## Ubuntu
+* don't forget to update your installation from time to time: ``sudo apt-get update``  ``sudo apt-get upgrade``
+* If you ever forget your password, you can [reset it](https://itsfoss.com/how-to-hack-ubuntu-password/)
+## Javascript 
 * ne pas pleurer les yarn install et compléter par npm install
 * ``npm -i`` will reinitialize npm
