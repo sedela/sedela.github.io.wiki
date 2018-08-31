@@ -20,6 +20,12 @@ He can combine these views to monitor his learning, make decisions ...
 
 Technically, these views/services are designed as Angular components, so they may be combined. Views are hierarchical, meaning that a view can aggregate some other views. 
 
+First views available are: 
+* Reflective writing
+* Competency checking
+* Universal Backpack (integrating Open badges and classical diplomas)
+* CV generator
+
 ## Peers and Tutors discussions 
 Reflection is easier when discussion with another trusted person is possible. Sedela enables the learner to contact some other persons, like peers or tutors, share some view, and initiate a discussion. 
 
