@@ -7,5 +7,6 @@ This documentation will enable you to be a Sedela contributor of new reflexive s
 ** Angular
 ** Cozy 
 * Install your own development environment
+
 or 
 * Browse  User documentation 
