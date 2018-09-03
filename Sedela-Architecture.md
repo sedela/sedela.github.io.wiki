@@ -14,7 +14,7 @@ Technically this folder is hosted in a [Cozy](https://cozy.io/en/). Each learner
 * He controls its personal data in a secure and private space;
 * ...
 
-## Services (NdA: a better name will be welcome - please propose one! views )
+## Services (NdA: a better name will be welcome - please propose one! views? Highlights? )
 A service enables a learner to add,manipulate, organize its data, to reflect on it, to synthetize relevant views, like indicators. 
 He can combine these views to monitor his learning, make decisions ...
 
