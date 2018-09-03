@@ -19,8 +19,8 @@ Hence folder structure is the following:
             * functionalities
                 * reflectiveWriting -- provide different views to support a social reflective writing process
                 * skillsMonitoring  -- provide different views to support a social skills monitoring process
-        * assets -- 
-            * environment
-            * fonts
-            * format
+        * assets  
+            * environment -- dedicated to editor
+            * fonts -- dedicated to editor 
+            * format -- dedicated to editor
     
