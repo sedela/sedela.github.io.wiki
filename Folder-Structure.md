@@ -11,15 +11,15 @@ Hence folder structure is the following:
     * src
         * app
             * basic
-                * editor
-                * evidenceMgt
-                * forum
-                * skillForm
-                * sharing
+                * editor -- the editor for reflexive writing
+                * evidenceMgt -- this is a folder view of all collected data
+                * forum -- a basic forum to discuss between peers 
+                * skillForm -- a form to assess its skills
+                * sharing -- show which evidence is shared with who 
             * functionalities
-                * reflectiveWriting
-                * skillsMonitoring
-        * assets
+                * reflectiveWriting -- provide different views to support a social reflective writing process
+                * skillsMonitoring  -- provide different views to support a social skills monitoring process
+        * assets -- 
             * environment
             * fonts
             * format
