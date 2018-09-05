@@ -14,6 +14,7 @@ Hence folder structure is the following:
                 * editor -- the editor for reflexive writing
                 * evidenceMgt -- this is a folder view of all collected data
                 * forum -- a basic forum to discuss between peers 
+                * model -- access to data 
                 * skillForm -- a form to assess its skills
                 * sharing -- show which evidence is shared with who 
             * functionalities
