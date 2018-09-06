@@ -42,8 +42,9 @@ Some convenient IDE exist:
 * il faut installer [npm](https://www.npmjs.com/get-npm) pour gérer la configuration de javascript (choisir la verssion LTS)
 * installation de Angular : ``npm -g install @angular/cli``
 
-On synchronise les répertoires de la machine de dev et la machine de test : 
-ou on passe par github 
+Save and share your development
+* Thanks a shared folder, you can access your project from both sides : guest and virtual machines
+* From one of those point, use a version control system. In Sedela project, we use github
 
 on le lance par la commande décrite ici https://docs.cozy.io/en/dev/app/ avec répertoire dist et pas build
 
