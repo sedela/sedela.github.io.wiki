@@ -1,5 +1,5 @@
 # If you are a Windows User
-You will have to install a Linux Virtual Machine, beacause it is the [Cozy's hosting and development environment](https://docs.cozy.io/en/install/debian/). 
+You will have to install a Linux Virtual Machine, because it is the [Cozy's hosting and development environment](https://docs.cozy.io/en/install/debian/). 
 
 The recommended environment is Ubuntu (or Debian) on a Virtualbox Virtual Machine.
 * In order to install VM, you will have [to desactivate Hyper-V mode/flag in Windows](http://www.fixedbyvonnie.com/2014/11/virtualbox-showing-32-bit-guest-versions-64-bit-host-os/#.VtnzL9CyF3s)
